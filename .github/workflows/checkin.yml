@@ -18,8 +18,8 @@ on:
         type: string
   schedule:
     # 默认每天北京时间 09:20 执行。修改时间时只改 cron 即可。
-    - cron: "20 9 * * *"
-      timezone: "Asia/Shanghai"
+    - cron: "2 16 * * *"
+      timezone: "Asia/Shanghai"   # GitHub Actions 不支持这个字段，会被忽略，一律按UTC算
 
 permissions:
   contents: read
